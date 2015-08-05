@@ -57,14 +57,11 @@ Before below sections, you'd better already pretty familiar with the tests devel
 Feature file, one tests folder can contains more than one feature file which has a natural language format describing a feature or part of a feature with representative examples of expected outcomes, e.g.
 
      Feature: api tests
-
           Scenario: api test 001
-
                When launch "haha"
-
-               And I go to "http://www.google.com"
-
-               And I wait for 1 seconds
+                And I go to "http://www.google.com"
+                And I wait for 1 seconds
+               Then I should see "Google"
 
 ## "steps.py"
 Python steps implementations file. In ATIP usage, this file will import the steps from ATIP. Of course, you can write your own steps to this "steps.py" file too. The build-in ATIP steps as following:
