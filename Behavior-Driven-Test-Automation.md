@@ -21,7 +21,7 @@ This solution implements Behavior-driven Development (abbreviated BDD) principle
 * Our solution implements BDD principles to allow users to use tests written in a ubiquitous language style to validate the web applications and web platform and offers a convenient and efficient way to develop, manage, execute the test cases, and easy to combine with high level test framework
 
 # Solution
-![image-name](https://github.com/yugang/web-resources/blob/master/atip/BDD-arch-001.PNG)
+![image-name](https://github.com/Honry/bdd-resources/blob/master/bdd_arch_001.png)
 
 ## "behave"
 ["behave is behaviour-driven development, Python style"](http://pythonhosted.org/behave/), and the page of ["comparisons with other tools"](http://pythonhosted.org/behave/comparison.html) shows why we select "behave" as the default BDD tool.
