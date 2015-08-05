@@ -69,7 +69,7 @@ Feature file, one tests folder can contains more than one feature file which has
 ## "steps.py"
 Python steps implementations file. In ATIP usage, this file will import the steps from ATIP. Of course, you can write your own steps to this "steps.py" file too. The build-in ATIP steps as following:
 
-'''"web" steps(Webdriver API based steps)''
+**"web" steps(Webdriver API based steps)**
 
 * @step(u'I launch "{app_name}" with "{apk_pkg_name}" and "{apk_activity_name}"')
 * @step(u'switch to "{app_name}"')
@@ -97,7 +97,7 @@ Python steps implementations file. In ATIP usage, this file will import the step
 * @step(u'I accept the alert')
 * @step(u'I should see an alert with text "{text}"')
 
-'''"android" steps(Android platform specific steps which is implemented by uiautomator)'''
+**"android" steps(Android platform specific steps which is implemented by uiautomator)**
 
 * @step(u'I launch "{app_name}" with "{apk_pkg_name}" and "{apk_activity_name}" on android')
 * @step(u'I scroll to end')
@@ -146,7 +146,7 @@ Python steps implementations file. In ATIP usage, this file will import the step
 * @step(u'I process "{class_target}" on the "{relative}" side of any "{class_name}" "{value_name}"')
 * @step(u'I reload process result to temporary value "{key}"')
 
-'''"common"(common operations cross different platforms) steps'''
+**"common" steps(common operations cross different platforms)**
 
 * @step(u'I wait for {timeout:d} seconds')
 * @step(u'call "{js}" scripts') - TBD
