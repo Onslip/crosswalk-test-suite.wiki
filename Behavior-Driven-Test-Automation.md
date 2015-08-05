@@ -180,7 +180,7 @@ ATIP source provides a script "tools/set_env.sh" which can help you to setup tho
 * A JSON config file which named "bdd.json for environment vars sharing, a template provided for reference: "atip/tools/bdd.*.json"
 
 ##Example
-![image-name](https://github.com/yugang/web-resources/blob/master/atip/BDD-example-001.PNG)
+![image-name](https://github.com/Honry/bdd-resources/blob/master/example_code_001.png)
 
 # Run Tests
 ![image-name](https://github.com/Honry/bdd-resources/blob/master/bdd_flow.png)
