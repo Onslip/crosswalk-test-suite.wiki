@@ -165,9 +165,18 @@ Python steps implementations file. In ATIP usage, this file will import the step
 * @step(u'I close airplane mode')
 
 ## "environment.py"
-Environmental controls. In ATIP usage, you can write the environment initial processes on this file. ATIP provides a template of "environment.py" for tests developers. This template supports running tests independently by "behave" tool. 
+Environmental controls. In ATIP usage, you can write the environment initial processes on this file. ATIP provides two templates of "environment.py" for tests developers. One is for WebDriver backend, the other one is for uiautomator backend. These templates support running tests independently by "behave" tool. 
 
-In Crosswalk testing, the template need to know the some test vars, e.g. which device be tested? which test platform? Some WebDriver vars. the vars can be got by following ways: 
+In WebDriver testing, the template need to know the some test vars, e.g. which device be tested? which test platform? Some WebDriver vars. the vars can be got by following ways: 
+
+* By environment vars:
+
+# TEST_PLATFORM
+# DEVICE_ID
+# CONNECT_TYPE
+# WEBDRIVER_VARS
+
+In uiautomator testing, only two environment vars are required, "TEST_PLATFORM" and "DEVICE_ID". This allows running uiautomator tests independently without WebDriver.
 
 * By environment vars:
 
