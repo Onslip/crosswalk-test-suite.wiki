@@ -1,10 +1,10 @@
 # Overview
-This solution implements Behavior-driven Development (abbreviated BDD)  principles to allow users to use tests written in a ubiquitous language style to validate the web applications and web platform and offers a convenient and efficient way to develop, manage, execute the test cases, and easy to combine with high level test framework
+This solution implements Behavior-driven Development (abbreviated BDD) principles to allow users to use tests written in a ubiquitous language style to validate the web/native applications and web/native platform and offers a convenient and efficient way to develop, manage, execute the test cases, and easy to combine with high level test framework
 
 # Background
 ## Application Test Automation Challenges
 * Hard to apply image recognition or platform native UI automation solution to web application
-* Multi-formity of web UI layout and elements requires a more  convenient test design and development method
+* Multi-formity of web UI layout and elements requires a more convenient test design and development method
 * Existing browser test automation techniques and tools have gap on support on web applications or web runtime
 
 ## WebDriver
