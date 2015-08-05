@@ -49,11 +49,9 @@ Before below sections, you'd better already pretty familiar with the tests devel
 
      tests/
       ├── environment.py
-
+      ├── environment.android.py
       ├── steps
-
       │   └── steps.py
-
       └── test.feature
 
 ## "test.feature"
