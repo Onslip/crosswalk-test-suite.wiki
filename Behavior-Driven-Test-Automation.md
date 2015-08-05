@@ -12,6 +12,9 @@ This solution implements Behavior-driven Development (abbreviated BDD) principle
 * Most popular instance of WebDriver specification is [selenium2.0](http://docs.seleniumhq.org/)
 * [Enable WebDriver on Crosswalk](https://crosswalk-project.org/#wiki/Crosswalk-WebDriver)
 
+## UIAutomator
+* [UIAutomator](https://github.com/xiaocong/uiautomator) is a Python wrapper of Android uiautomator testing framework. It works on Android 4.1+ simply with Android device attached via adb, no need to install anything on Android device.
+
 ## BDD
 * An agile software development technique that encourages collaboration between developers, QA and non-technical or business participants in a software project.
 * Our solution implements BDD principles to allow users to use tests written in a ubiquitous language style to validate the web applications and web platform and offers a convenient and efficient way to develop, manage, execute the test cases, and easy to combine with high level test framework
