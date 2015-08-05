@@ -183,7 +183,7 @@ ATIP source provides a script "tools/set_env.sh" which can help you to setup tho
 ![image-name](https://github.com/yugang/web-resources/blob/master/atip/BDD-example-001.PNG)
 
 # Run Tests
-![image-name](https://github.com/yugang/web-resources/blob/master/atip/BDD-following-001.PNG)
+![image-name](https://github.com/Honry/bdd-resources/blob/master/bdd_flow.png)
 
 * Testkit-lite: Please check testkit-lite project for details
 * Behave: 
