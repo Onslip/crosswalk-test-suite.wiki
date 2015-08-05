@@ -171,23 +171,16 @@ In WebDriver testing, the template need to know the some test vars, e.g. which d
 
 * By environment vars:
 
-# TEST_PLATFORM
-# DEVICE_ID
-# CONNECT_TYPE
-# WEBDRIVER_VARS
-
-In uiautomator testing, only two environment vars are required, "TEST_PLATFORM" and "DEVICE_ID". This allows running uiautomator tests independently without WebDriver.
-
-* By environment vars:
-
 1. TEST_PLATFORM
 1. DEVICE_ID
 1. CONNECT_TYPE
 1. WEBDRIVER_VARS
 
+In uiautomator testing, only two environment vars are required, "TEST_PLATFORM" and "DEVICE_ID". This allows running uiautomator tests independently without WebDriver.
+
 ATIP source provides a script "tools/set_env.sh" which can help you to setup those environment vars. Especially, the environment.py template can get those environment vars from [Testkit-lite](https://github.com/testkit/testkit-lite) tool automatically:
 
-* A JSON config file which named "webdriver.json for environment vars sharing, a template provided for reference: "atip/tools/webdriver.*.json"
+* A JSON config file which named "bdd.json for environment vars sharing, a template provided for reference: "atip/tools/bdd.*.json"
 
 ##Example
 ![image-name](https://github.com/yugang/web-resources/blob/master/atip/BDD-example-001.PNG)
@@ -198,7 +191,7 @@ ATIP source provides a script "tools/set_env.sh" which can help you to setup tho
 * Testkit-lite: Please check testkit-lite project for details
 * Behave: 
 
-1. Setup test ENVs by set_env.sh or webdriver.json
+1. Setup test ENVs by set_env.sh or bdd.json
 1. Run "behave" as:
 
      $cd path-to/tests
