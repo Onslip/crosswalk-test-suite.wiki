@@ -3,9 +3,10 @@ This solution implements Behavior-driven Development (abbreviated BDD) principle
 
 # Background
 ## Application Test Automation Challenges
-* Hard to define unified steps for multi-formity native UI of different Android device
+* Hard to automate System level operations such as opening the Settings menu or the app launcher in a test device
+* Hard to implement cross-app functional UI automation testing across system and installed apps
 * Hard to apply image recognition or platform native UI automation solution to web application
-* Multi-formity of web UI layout and elements requires a more convenient test design and development method
+* Multi-formity of web/native UI layout and elements requires a more convenient test design and development method
 * Existing browser test automation techniques and tools have gap on support on web applications or web runtime
 
 ## WebDriver
