@@ -142,6 +142,7 @@ Python steps implementations file. In ATIP usage, this file will import the step
 * @step(u'I close wifi')
 * @step(u'I open airplane mode')
 * @step(u'I close airplane mode')
+* @step(u'I execute command "{command_line}"')
 
 ## "environment.py"
 Environmental controls. In ATIP usage, you can write the environment initial processes on this file. ATIP provides two templates of "environment.py" for tests developers. One is for WebDriver backend, the other one is for uiautomator backend. These templates support running tests independently by "behave" tool. 
